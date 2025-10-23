@@ -1,0 +1,479 @@
+[15:20:26] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[15:20:26] [Server thread/INFO]: Loading properties
+[15:20:26] [Server thread/INFO]: Default game type: SURVIVAL
+[15:20:26] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[15:20:26] [Server thread/INFO]: Debug logging is disabled
+[15:20:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:20:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:20:26] [Server thread/INFO]: Generating keypair
+[15:20:27] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:20:27] [Server thread/INFO]: Using epoll channel type
+[15:20:27] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:20:27] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:20:27] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:20:27] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:20:27] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:20:27] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[15:20:27] [Server thread/INFO]: Preparing level "world"
+[15:20:27] [Server thread/INFO]: -------- World Settings For [world] --------
+[15:20:27] [Server thread/INFO]: Mob Spawn Range: 4
+[15:20:27] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:20:27] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:20:27] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:20:27] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:20:27] [Server thread/INFO]: Random Lighting Updates: false
+[15:20:27] [Server thread/INFO]: Structure Info Saving: true
+[15:20:27] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:20:27] [Server thread/INFO]: Max TNT Explosions: 100
+[15:20:27] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:20:27] [Server thread/INFO]: View Distance: 5
+[15:20:27] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:20:27] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:20:27] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:20:27] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:20:27] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:20:27] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:20:27] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:20:28] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[15:20:28] [Server thread/INFO]: Mob Spawn Range: 4
+[15:20:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:20:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:20:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:20:28] [Server thread/INFO]: Random Lighting Updates: false
+[15:20:28] [Server thread/INFO]: Structure Info Saving: true
+[15:20:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:20:28] [Server thread/INFO]: Max TNT Explosions: 100
+[15:20:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:20:28] [Server thread/INFO]: View Distance: 5
+[15:20:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:20:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:20:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:20:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:20:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:20:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:20:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:20:28] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[15:20:28] [Server thread/INFO]: Mob Spawn Range: 4
+[15:20:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:20:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:20:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:20:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:20:28] [Server thread/INFO]: Random Lighting Updates: false
+[15:20:28] [Server thread/INFO]: Structure Info Saving: true
+[15:20:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:20:28] [Server thread/INFO]: Max TNT Explosions: 100
+[15:20:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:20:28] [Server thread/INFO]: View Distance: 5
+[15:20:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:20:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:20:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:20:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:20:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:20:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:20:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:20:28] [Server thread/INFO]: Preparing start region for level 0 (Seed: -8241982478923846272)
+[15:20:29] [Server thread/INFO]: Preparing spawn area: 18%
+[15:20:29] [Server thread/INFO]: Preparing start region for level 1 (Seed: -8241982478923846272)
+[15:20:29] [Server thread/INFO]: Preparing start region for level 2 (Seed: -8241982478923846272)
+[15:20:29] [Server thread/INFO]: Done (2.406s)! For help, type "help" or "?"
+[15:20:29] [Server thread/INFO]: Timings Reset
+[15:20:40] [User Authenticator #1/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[15:20:41] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:44204] logged in with entity id 51 at ([world]-5403.770494113611, 70.0, 877.0001044061619)
+[15:20:45] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[15:20:45] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[15:23:26] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[15:23:26] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[15:23:47] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[15:23:47] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[15:24:56] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[15:24:56] [Server thread/INFO]: BrandonR left the game
+[15:52:47] [User Authenticator #2/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[15:52:47] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:55458] logged in with entity id 313 at ([world]-5435.633212164691, 82.0, 877.5123548506816)
+[15:52:48] [Async Chat Thread - #0/INFO]: <BrandonR> yo
+[15:59:44] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[15:59:44] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[16:00:21] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:00:21] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:04:47] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[16:04:47] [Server thread/INFO]: BrandonR left the game
+[16:05:43] [User Authenticator #3/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[16:05:44] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:34500] logged in with entity id 1866 at ([world]-5440.930349982508, 82.0, 875.5353825066383)
+[16:07:49] [Async Chat Thread - #1/INFO]: <BrandonR> button
+[16:09:53] [Async Chat Thread - #2/INFO]: <BrandonR> w
+[16:11:48] [User Authenticator #4/INFO]: UUID of player Kai is a3ed28af-f8c4-3716-8747-f0cacbac5ba1
+[16:11:48] [Server thread/INFO]: Kai[/0:0:0:0:0:0:0:1%0:37020] logged in with entity id 2036 at ([world_nether]-291.2148798260151, 48.55000001192093, -15.043986204393361)
+[16:11:49] [Async Chat Thread - #3/INFO]: <BrandonR> yo
+[16:11:52] [Async Chat Thread - #3/INFO]: <Kai> yo
+[16:12:23] [Async Chat Thread - #3/INFO]: <Kai> i'm still in the boat with the mending villager
+[16:12:33] [Async Chat Thread - #3/INFO]: <BrandonR> yeah it despawned when u left
+[16:12:58] [Async Chat Thread - #3/INFO]: <Kai> oh
+[16:13:25] [Server thread/INFO]: BrandonR issued server command: /effect brandonr night_vision 10000 255
+[16:13:25] [Server thread/INFO]: [BrandonR: Given Night Vision (ID 16) * 255 to BrandonR for 10000 seconds]
+[16:13:28] [Server thread/INFO]: BrandonR issued server command: /effect brandonr night_vision 10000 255 true
+[16:13:28] [Server thread/INFO]: [BrandonR: Given Night Vision (ID 16) * 255 to BrandonR for 10000 seconds]
+[16:13:52] [Async Chat Thread - #3/INFO]: <Kai> are you back at the base?
+[16:14:07] [Async Chat Thread - #3/INFO]: <BrandonR> no just keep following the tunnel
+[16:14:27] [Async Chat Thread - #3/INFO]: <Kai> talr
+[16:16:02] [Async Chat Thread - #4/INFO]: <BrandonR> tell me when u get there
+[16:16:06] [Async Chat Thread - #4/INFO]: <Kai> alr
+[16:17:44] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:17:44] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:17:55] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:17:55] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:19:02] [Async Chat Thread - #5/INFO]: <BrandonR> how u holding up
+[16:19:43] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[16:19:43] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[16:20:56] [Async Chat Thread - #6/INFO]: <Kai> is it the closer or farther portal
+[16:21:10] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:21:10] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:21:17] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:21:17] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:21:29] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:21:29] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:21:41] [Async Chat Thread - #6/INFO]: <BrandonR> im going to go look for u
+[16:21:45] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:21:45] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:21:49] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:21:49] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:22:29] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:22:29] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:22:54] [Async Chat Thread - #7/INFO]: <BrandonR> yo
+[16:22:57] [Async Chat Thread - #7/INFO]: <Kai> yo
+[16:23:07] [Async Chat Thread - #7/INFO]: <BrandonR> go in without the boat just
+[16:23:23] [Async Chat Thread - #7/INFO]: <BrandonR> i wanna see where it spawns u
+[16:23:30] [Async Chat Thread - #7/INFO]: <BrandonR> no dont take the villager
+[16:23:39] [Async Chat Thread - #7/INFO]: <BrandonR> where does it spawn u
+[16:23:46] [Async Chat Thread - #7/INFO]: <BrandonR> is it inside of a base or nt
+[16:23:49] [Async Chat Thread - #7/INFO]: <Kai> im in a forest
+[16:23:52] [Async Chat Thread - #7/INFO]: <Kai> with flowers
+[16:24:00] [Server thread/INFO]: BrandonR issued server command: /break the portal
+[16:24:04] [Async Chat Thread - #7/INFO]: <BrandonR> break the portal
+[16:24:15] [Async Chat Thread - #7/INFO]: <Kai> i see some gunpowder on the ground
+[16:24:33] [Async Chat Thread - #7/INFO]: <Kai> portal's broken
+[16:24:41] [Async Chat Thread - #7/INFO]: <BrandonR> ok
+[16:24:51] [Async Chat Thread - #7/INFO]: <BrandonR> bruh
+[16:25:14] [Async Chat Thread - #7/INFO]: <BrandonR> the base is like 200 block away
+[16:25:20] [Async Chat Thread - #7/INFO]: <Kai> bruh
+[16:25:41] [Async Chat Thread - #7/INFO]: <BrandonR> i have a piston we can use to push him up
+[16:25:48] [Async Chat Thread - #7/INFO]: <Kai> alr
+[16:25:54] [Server thread/INFO]: BrandonR issued server command: /give brandonr boat
+[16:25:54] [Server thread/INFO]: [BrandonR: Given [Oak Boat] * 1 to BrandonR]
+[16:25:55] [Async Chat Thread - #7/INFO]: <Kai> one sec
+[16:26:00] [Async Chat Thread - #7/INFO]: <Kai> i need to craft a bopat
+[16:26:53] [Async Chat Thread - #7/INFO]: <Kai> could we try building another portal
+[16:26:53] [Server thread/INFO]: BrandonR issued server command: /give brandonr boat
+[16:26:53] [Server thread/INFO]: [BrandonR: Given [Oak Boat] * 1 to BrandonR]
+[16:27:00] [Async Chat Thread - #7/INFO]: <Kai> in the nether
+[16:27:10] [Async Chat Thread - #7/INFO]: <BrandonR> im read in the overworld send him thru
+[16:27:28] [Async Chat Thread - #7/INFO]: <BrandonR> send him thru
+[16:27:40] [Async Chat Thread - #7/INFO]: <BrandonR> remeber break the boat
+[16:27:50] [Async Chat Thread - #7/INFO]: <Kai> hes not going through
+[16:27:54] [Async Chat Thread - #7/INFO]: <BrandonR> bruh
+[16:28:20] [Async Chat Thread - #7/INFO]: <BrandonR> what is bro doing
+[16:28:50] [Async Chat Thread - #7/INFO]: <Kai> hes not here
+[16:28:54] [Async Chat Thread - #7/INFO]: <BrandonR> hes still her
+[16:28:57] [Async Chat Thread - #7/INFO]: <Kai> oh
+[16:29:32] [Async Chat Thread - #7/INFO]: <BrandonR> got him
+[16:29:48] [Async Chat Thread - #7/INFO]: <Kai> nice
+[16:30:01] [Server thread/INFO]: BrandonR issued server command: /give brandonr piston
+[16:30:01] [Server thread/INFO]: [BrandonR: Given [Piston] * 1 to BrandonR]
+[16:30:15] [Async Chat Thread - #7/INFO]: <Kai> do you have a power source
+[16:30:16] [Async Chat Thread - #7/INFO]: <BrandonR> wait lemme se eif there is a river that takes us there
+[16:30:52] [Async Chat Thread - #7/INFO]: <BrandonR> get into the river
+[16:31:13] [Server thread/WARN]: Boat (vehicle of Kai) moved wrongly!
+[16:31:13] [Server thread/WARN]: Boat (vehicle of Kai) moved wrongly!
+[16:31:14] [Server thread/WARN]: Boat (vehicle of Kai) moved wrongly!
+[16:34:08] [Async Chat Thread - #8/INFO]: <BrandonR> we can push him ther using water
+[16:34:28] [Async Chat Thread - #8/INFO]: <Kai> we could just make a bsement in the mountain
+[16:34:33] [Async Chat Thread - #8/INFO]: <Kai> and kep him there
+[16:34:45] [Async Chat Thread - #8/INFO]: <Kai> just so we dont have to go up at all
+[16:35:01] [Async Chat Thread - #8/INFO]: <BrandonR> true but sebastian has a base around here
+[16:35:14] [Async Chat Thread - #8/INFO]: <Kai> how
+[16:35:21] [Async Chat Thread - #8/INFO]: <BrandonR> he followed me
+[16:35:30] [Async Chat Thread - #8/INFO]: <BrandonR> i forgot to turn off coord
+[16:35:45] [Async Chat Thread - #8/INFO]: <Kai> bruh
+[16:36:23] [Async Chat Thread - #8/INFO]: <BrandonR> wait
+[16:36:32] [Async Chat Thread - #8/INFO]: <BrandonR> we cant let him fall in a hole
+[16:37:51] [Async Chat Thread - #9/INFO]: <BrandonR> bring the villager her
+[16:38:20] [Server thread/INFO]: BrandonR issued server command: /give brandonr piston
+[16:38:20] [Server thread/INFO]: [BrandonR: Given [Piston] * 1 to BrandonR]
+[16:38:32] [Server thread/INFO]: BrandonR issued server command: /give brandonr piston
+[16:38:32] [Server thread/INFO]: [BrandonR: Given [Piston] * 1 to BrandonR]
+[16:38:32] [Server thread/INFO]: BrandonR issued server command: /give brandonr piston
+[16:38:32] [Server thread/INFO]: [BrandonR: Given [Piston] * 1 to BrandonR]
+[16:39:36] [Server thread/INFO]: BrandonR issued server command: /give brandonr red
+[16:39:36] [Server thread/INFO]: [BrandonR: There is no such item with name minecraft:red]
+[16:39:46] [Server thread/INFO]: BrandonR issued server command: /give brandonr redstone_torch 25
+[16:39:46] [Server thread/INFO]: [BrandonR: Given [Redstone Torch] * 25 to BrandonR]
+[16:40:08] [Async Chat Thread - #10/INFO]: <BrandonR> ill make some railroads
+[16:40:44] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:40:44] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:41:19] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:41:19] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:41:21] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:41:21] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:41:52] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[16:41:52] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[16:42:22] [Server thread/INFO]: Kai lost connection: Disconnected
+[16:42:22] [Server thread/INFO]: Kai left the game
+[16:43:56] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:43:56] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:46:34] [User Authenticator #5/INFO]: UUID of player Kai is a3ed28af-f8c4-3716-8747-f0cacbac5ba1
+[16:46:34] [Server thread/INFO]: Kai[/0:0:0:0:0:0:0:1%0:34364] logged in with entity id 5526 at ([world]-5412.839741101172, 63.0, 915.4716621500361)
+[16:46:43] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:46:43] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:47:35] [Async Chat Thread - #11/INFO]: <BrandonR> lets go
+[16:47:39] [Async Chat Thread - #11/INFO]: <Kai> wwww
+[16:47:41] [Async Chat Thread - #11/INFO]: <BrandonR> burh
+[16:48:35] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:48:35] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:48:48] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:48:48] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:48:58] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:48:58] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:49:07] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[16:49:07] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[16:49:08] [Server thread/INFO]: BrandonR issued server command: /gamemode cs
+[16:49:08] [Server thread/INFO]: [BrandonR: 'cs' is not a valid number]
+[16:49:10] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:49:10] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:49:30] [Server thread/INFO]: BrandonR issued server command: /give brandonr stone
+[16:49:30] [Server thread/INFO]: [BrandonR: Given [Stone] * 1 to BrandonR]
+[16:49:32] [Server thread/INFO]: BrandonR issued server command: /give brandonr stone
+[16:49:32] [Server thread/INFO]: [BrandonR: Given [Stone] * 1 to BrandonR]
+[16:50:39] [Async Chat Thread - #12/INFO]: <BrandonR> eeasy wor
+[16:50:50] [Async Chat Thread - #12/INFO]: <BrandonR> there is a village nearby i think
+[16:50:56] [Async Chat Thread - #12/INFO]: <Kai> nice
+[16:51:52] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[16:51:52] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[16:51:54] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[16:51:54] [Server thread/INFO]: BrandonR left the game
+[16:52:28] [Server thread/INFO]: Kai lost connection: Disconnected
+[16:52:28] [Server thread/INFO]: Kai left the game
+[17:04:35] [User Authenticator #6/INFO]: UUID of player Kai is a3ed28af-f8c4-3716-8747-f0cacbac5ba1
+[17:04:35] [Server thread/INFO]: Kai[/0:0:0:0:0:0:0:1%0:50408] logged in with entity id 6500 at ([world]-5358.844036222496, 77.0, 852.9206579241024)
+[17:07:52] [Server thread/INFO]: Kai lost connection: Disconnected
+[17:07:52] [Server thread/INFO]: Kai left the game
+[17:10:11] [User Authenticator #7/INFO]: UUID of player Kai is a3ed28af-f8c4-3716-8747-f0cacbac5ba1
+[17:10:11] [Server thread/INFO]: Kai[/0:0:0:0:0:0:0:1%0:49048] logged in with entity id 7343 at ([world]-5370.688808597358, 76.0, 853.6251636910494)
+[17:25:54] [Server thread/INFO]: Kai lost connection: Disconnected
+[17:25:54] [Server thread/INFO]: Kai left the game
+[17:31:42] [User Authenticator #8/INFO]: UUID of player Kai is a3ed28af-f8c4-3716-8747-f0cacbac5ba1
+[17:31:43] [Server thread/INFO]: Kai[/0:0:0:0:0:0:0:1%0:48822] logged in with entity id 8112 at ([world]-5437.997433203178, 82.0, 878.1705558709186)
+[17:32:30] [User Authenticator #8/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[17:32:30] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:55200] logged in with entity id 8230 at ([world]-5429.622459112541, 82.0, 875.3000000119209)
+[17:32:36] [Async Chat Thread - #13/INFO]: <BrandonR> yo
+[17:32:41] [Async Chat Thread - #13/INFO]: <Kai> yo
+[17:32:46] [Async Chat Thread - #13/INFO]: <BrandonR> u move the villager?
+[17:32:55] [Async Chat Thread - #13/INFO]: <BrandonR> bro look
+[17:33:04] [Async Chat Thread - #13/INFO]: <BrandonR> its still work in progress
+[17:33:23] [Async Chat Thread - #13/INFO]: <Kai> what do you do
+[17:33:23] [Async Chat Thread - #13/INFO]: <BrandonR> dont jump down there
+[17:33:47] [Async Chat Thread - #13/INFO]: <BrandonR> theres a chest
+[17:33:51] [Async Chat Thread - #13/INFO]: <BrandonR> open it and it opens
+[17:34:25] [Async Chat Thread - #13/INFO]: <BrandonR> there is a chest
+[17:36:05] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[17:36:05] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[17:37:50] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[17:37:50] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[17:38:35] [Server thread/INFO]: BrandonR issued server command: /fill -5448 67 885
+[17:38:52] [Server thread/INFO]: BrandonR issued server command: /fill -5448 67 885 -5440 68 877 air
+[17:38:52] [Server thread/INFO]: [BrandonR: 112 blocks filled]
+[17:47:48] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[17:47:48] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[17:47:55] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[17:47:55] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[17:48:31] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[17:48:31] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[17:50:19] [Server thread/INFO]: Kai issued server command: /tell kai
+[17:50:23] [Server thread/INFO]: Kai issued server command: /tell kai h
+[17:50:23] [Server thread/INFO]: [Kai: You can't send a private message to yourself!]
+[17:50:38] [Async Chat Thread - #14/INFO]: <Kai> -4396 1700
+[17:53:18] [Server thread/INFO]: BrandonR lost connection: Timed out
+[17:53:18] [Server thread/INFO]: BrandonR left the game
+[17:54:30] [User Authenticator #9/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[17:54:30] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:54340] logged in with entity id 11577 at ([world]-5440.817449073278, 67.0, 880.4934426683003)
+[17:55:17] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[17:55:17] [Server thread/INFO]: BrandonR left the game
+[17:55:47] [User Authenticator #10/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[17:55:47] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:51782] logged in with entity id 11712 at ([world]-5445.566564600923, 67.0, 879.6257461950013)
+[17:58:04] [Server thread/WARN]: BrandonR was kicked due to keepalive timeout!
+[17:58:04] [Server thread/INFO]: BrandonR lost connection: Timed out
+[17:58:04] [Server thread/INFO]: BrandonR left the game
+[17:58:05] [Server thread/WARN]: handleDisconnection() called twice
+[18:02:07] [User Authenticator #11/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[18:02:07] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:58698] logged in with entity id 12503 at ([world]-5445.010889023184, 67.0, 882.6104383601305)
+[18:02:15] [Async Chat Thread - #15/INFO]: <Kai> yo
+[18:02:26] [Async Chat Thread - #15/INFO]: <BrandonR> yo
+[18:02:47] [Async Chat Thread - #15/INFO]: <Kai> i found the closest end portal
+[18:02:54] [Async Chat Thread - #15/INFO]: <BrandonR> how far is it
+[18:03:05] [Async Chat Thread - #15/INFO]: <Kai> -4408 1687
+[18:03:11] [Async Chat Thread - #15/INFO]: <BrandonR> thats pretty close
+[18:03:26] [Async Chat Thread - #15/INFO]: <Kai> especially qwith elytra
+[18:04:32] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[18:04:32] [Server thread/INFO]: BrandonR left the game
+[18:04:50] [User Authenticator #12/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[18:04:50] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:51180] logged in with entity id 12824 at ([world]-5424.699999988079, 67.0, 881.596400109515)
+[18:05:33] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[18:05:33] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[18:05:39] [Server thread/WARN]: BrandonR moved wrongly!
+[18:06:22] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[18:06:22] [Server thread/INFO]: BrandonR left the game
+[18:10:42] [User Authenticator #13/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[18:10:42] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:55776] logged in with entity id 14687 at ([world]-5410.097506632224, 69.5, 877.5049965229313)
+[18:10:51] [Async Chat Thread - #16/INFO]: <BrandonR> kai check the rom
+[18:13:25] [Server thread/INFO]: BrandonR issued server command: /gamemode spectator
+[18:13:25] [Server thread/INFO]: [BrandonR: Set own game mode to Spectator Mode]
+[18:13:29] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[18:13:29] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[18:13:33] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[18:13:33] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[18:14:14] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[18:14:14] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[18:15:38] [Async Chat Thread - #17/INFO]: <Kai> yo
+[18:15:41] [Async Chat Thread - #17/INFO]: <BrandonR> yeah
+[18:15:45] [Async Chat Thread - #17/INFO]: <Kai> can i have my shulker back
+[18:15:50] [Async Chat Thread - #17/INFO]: <Kai> thakns
+[18:15:58] [Async Chat Thread - #17/INFO]: <BrandonR> did u pick it up?
+[18:17:41] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[18:17:41] [Server thread/INFO]: BrandonR left the game
+[18:18:57] [User Authenticator #14/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[18:18:57] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:42640] logged in with entity id 15406 at ([world]-5442.3520543910145, 67.0, 882.0646631019772)
+[18:19:24] [Server thread/INFO]: BrandonR issued server command: /give brandonr soul_sand 10
+[18:19:24] [Server thread/INFO]: [BrandonR: Given [Soul Sand] * 10 to BrandonR]
+[18:22:22] [Async Chat Thread - #18/INFO]: <BrandonR> yo we have a whole plantation here
+[18:22:28] [Async Chat Thread - #18/INFO]: <Kai> yessir
+[18:22:38] [Async Chat Thread - #18/INFO]: <Kai> we need a lot of paper
+[18:22:40] [Async Chat Thread - #18/INFO]: <BrandonR> im going to start curing villager to make a farm
+[18:22:45] [Async Chat Thread - #18/INFO]: <BrandonR> paper for?
+[18:22:51] [Async Chat Thread - #18/INFO]: <Kai> rockets and trading
+[18:22:53] [Async Chat Thread - #18/INFO]: <BrandonR> oh yeah
+[18:23:22] [Server thread/INFO]: BrandonR issued server command: /give brandonr sugar_cane 64
+[18:23:22] [Server thread/INFO]: [BrandonR: There is no such item with name minecraft:sugar_cane]
+[18:23:27] [Server thread/INFO]: BrandonR issued server command: /give brandonr sugarcane 64
+[18:23:27] [Server thread/INFO]: [BrandonR: There is no such item with name minecraft:sugarcane]
+[18:23:32] [Server thread/INFO]: BrandonR issued server command: /give brandonr cane 64
+[18:23:32] [Server thread/INFO]: [BrandonR: There is no such item with name minecraft:cane]
+[18:23:35] [Server thread/INFO]: BrandonR issued server command: /gamemode c
+[18:23:35] [Server thread/INFO]: [BrandonR: Set own game mode to Creative Mode]
+[18:23:42] [Server thread/INFO]: BrandonR issued server command: /gamemode s
+[18:23:42] [Server thread/INFO]: [BrandonR: Set own game mode to Survival Mode]
+[18:23:54] [Server thread/INFO]: BrandonR issued server command: /give brandonr reed 64
+[18:23:54] [Server thread/INFO]: [BrandonR: There is no such item with name minecraft:reed]
+[18:23:57] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:23:57] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:24:00] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:24:00] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:24:01] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:24:01] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:25:14] [Async Chat Thread - #19/INFO]: <Kai> how much sugarcane do you have
+[18:25:19] [Async Chat Thread - #19/INFO]: <Kai> to plant
+[18:25:19] [Async Chat Thread - #19/INFO]: <BrandonR> three stacks
+[18:25:22] [Async Chat Thread - #19/INFO]: <Kai> alr
+[18:25:25] [Async Chat Thread - #19/INFO]: <BrandonR> u need some
+[18:25:31] [Async Chat Thread - #19/INFO]: <Kai> i have a lot
+[18:25:33] [Async Chat Thread - #19/INFO]: <BrandonR> ok
+[18:28:52] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[18:28:52] [Server thread/INFO]: BrandonR left the game
+[18:29:39] [User Authenticator #15/INFO]: UUID of player BrandonR is 1876ce01-0a89-3cf8-ba6f-18006e9be3d7
+[18:29:40] [Server thread/INFO]: BrandonR[/0:0:0:0:0:0:0:1%0:36202] logged in with entity id 16572 at ([world]-5375.829879549512, 69.0, 938.8731246561932)
+[18:30:31] [Async Chat Thread - #20/INFO]: <BrandonR> slide me some sugar cane
+[18:30:35] [Async Chat Thread - #20/INFO]: <BrandonR> ill help you plant
+[18:30:54] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:30:54] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:30:55] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:30:55] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:30:55] [Server thread/INFO]: BrandonR issued server command: /give brandonr reeds 64
+[18:30:55] [Server thread/INFO]: [BrandonR: Given [Sugar Canes] * 64 to BrandonR]
+[18:31:03] [Async Chat Thread - #20/INFO]: <BrandonR> how long are they
+[18:31:09] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[18:31:09] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[18:31:10] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[18:31:10] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[18:31:10] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[18:31:10] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[18:31:13] [Async Chat Thread - #20/INFO]: <Kai> doesn't matter
+[18:37:07] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[18:37:07] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[18:37:09] [Server thread/INFO]: BrandonR issued server command: /give brandonr dirt 64
+[18:37:09] [Server thread/INFO]: [BrandonR: Given [Dirt] * 64 to BrandonR]
+[18:39:26] [Async Chat Thread - #21/INFO]: <BrandonR> is this enough or should we keep going
+[18:39:33] [Async Chat Thread - #21/INFO]: <Kai> this should be enough
+[18:40:17] [Server thread/INFO]: BrandonR issued server command: /weather thunder
+[18:40:17] [Server thread/INFO]: [BrandonR: Changing to rain and thunder]
+[18:40:21] [Async Chat Thread - #21/INFO]: <BrandonR> no way
+[18:40:29] [Async Chat Thread - #21/INFO]: <Kai> thunderstorm?
+[18:40:33] [Async Chat Thread - #21/INFO]: <BrandonR> i think so
+[18:47:27] [Async Chat Thread - #22/INFO]: <BrandonR> should i grab horses
+[18:47:42] [Async Chat Thread - #22/INFO]: <Kai> are there some nearby?
+[18:47:53] [Async Chat Thread - #22/INFO]: <BrandonR> i found like 6-7\
+[18:48:07] [Async Chat Thread - #22/INFO]: <Kai> i brought like 10 saddle
+[18:48:20] [Async Chat Thread - #22/INFO]: <BrandonR> im at -5490 69 1157
+[18:48:45] [Async Chat Thread - #22/INFO]: <Kai> w
+[18:48:49] [Async Chat Thread - #22/INFO]: <BrandonR> bring some saddles
+[18:49:24] [Server thread/INFO]: BrandonR issued server command: /give brandonr lead 10
+[18:49:24] [Server thread/INFO]: [BrandonR: Given [Lead] * 10 to BrandonR]
+[18:50:04] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:50:30] [Async Chat Thread - #23/INFO]: <Kai> im just him
+[18:50:37] [Async Chat Thread - #23/INFO]: <BrandonR> w
+[18:52:06] [Async Chat Thread - #24/INFO]: <BrandonR> where i sthe way back home
+[18:52:14] [Async Chat Thread - #24/INFO]: <Kai> follow me
+[18:53:02] [Async Chat Thread - #24/INFO]: <BrandonR> where id u go
+[18:54:11] [Async Chat Thread - #25/INFO]: <Kai> yo
+[18:54:18] [Async Chat Thread - #25/INFO]: <Kai> where'd you go
+[18:54:37] [Async Chat Thread - #25/INFO]: <BrandonR> my horse became untied
+[18:54:40] [Async Chat Thread - #25/INFO]: <Kai> oh
+[18:55:09] [Async Chat Thread - #25/INFO]: <Kai> im goin to go back and tell you the coords
+[18:55:12] [Async Chat Thread - #25/INFO]: <BrandonR> ok
+[18:55:43] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:32] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:32] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:33] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:34] [Server thread/WARN]: Horse (vehicle of Kai) moved wrongly!
+[18:56:52] [Server thread/INFO]: BrandonR lost connection: Disconnected
+[18:56:52] [Server thread/INFO]: BrandonR left the game
+[19:01:01] [Async Chat Thread - #26/INFO]: <Kai> -688 96
+[19:01:23] [Async Chat Thread - #26/INFO]: <Kai> -592 320
+[19:01:46] [Async Chat Thread - #26/INFO]: <Kai> -673 148 w
+[19:04:46] [Server thread/INFO]: Kai lost connection: Disconnected
+[19:04:46] [Server thread/INFO]: Kai left the game
